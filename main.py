@@ -39,9 +39,14 @@ class Colors:
 
 def print_banner():
     """Prints the application banner and current configuration."""
+    from graph_builder import get_knowledge_graph
+    kg = get_knowledge_graph()
+    num_nodes = kg.graph.number_of_nodes()
+    num_edges = kg.graph.number_of_edges()
+
     print(f"{Colors.BOLD}{Colors.CYAN}")
     print("=" * 70)
-    print("      ASHEN ERA LORE MASTER — CHIEF ARCHIVIST (PHASE 3: MULTIMODAL)")
+    print("      ASHEN ERA LORE MASTER — CHIEF ARCHIVIST (PHASE 4: PRODUCTION)")
     print("                SLIIT Codefest 2026 AI Challenge")
     print("=" * 70)
     print(f"{Colors.RESET}")
@@ -49,10 +54,13 @@ def print_banner():
     print(f" {Colors.BOLD}Vision Model:{Colors.RESET} {config.VISION_MODEL}")
     print(f" {Colors.BOLD}Embeddings:{Colors.RESET}   {config.EMBEDDING_MODEL} (Provider: {config.EMBEDDING_PROVIDER})")
     print(f" {Colors.BOLD}Vector DB:{Colors.RESET}    ChromaDB ('{config.CHROMA_COLLECTION_NAME}' | Cloud: {config.is_chroma_cloud()})")
-    print(f" {Colors.BOLD}Tools:{Colors.RESET}        search_ashen_archives, read_full_document, analyze_visual_evidence")
+    print(f" {Colors.BOLD}Graph KG:{Colors.RESET}     {num_nodes} entities | {num_edges} relations (NetworkX)")
+    print(f" {Colors.BOLD}Tools:{Colors.RESET}        traverse_knowledge_graph, search_ashen_archives,")
+    print(f"               read_full_document, analyze_visual_evidence")
     print(f" {Colors.BOLD}Audit Log:{Colors.RESET}    {LOG_FILE_PATH.name}")
     print(f" {Colors.BOLD}Resiliency:{Colors.RESET}   Tenacity exponential backoff (max 5 retries)")
     print("-" * 70)
+
 
 
 def format_observation(text: str, max_chars: int = 500) -> str:

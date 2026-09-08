@@ -1,51 +1,76 @@
 """
-Configuration Module for Ashen Era Lore Master Agent.
+Configuration Module for Ashen Era Lore Master Agent (Phase 4 Production).
 
-Centralizes environment variables, API endpoints, ChromaDB persistence paths,
-Chroma Cloud integration, and ingestion targets. Supports easy switching between
-OpenAI, OpenRouter, Voyage AI, and local embeddings.
+Centralizes environment variables, API endpoints, ChromaDB local persistence,
+Voyage AI embeddings, Knowledge Graph paths, OpenRouter production LLM/VLM,
+and multi-source ingestion targets.
 """
 
 import os
+import logging
 from pathlib import Path
 from dotenv import load_dotenv
+
+logger = logging.getLogger("Config")
 
 # Base project directory (d:\Hackthon\codefest\AI\code)
 BASE_DIR = Path(__file__).resolve().parent
 WORKSPACE_ROOT = BASE_DIR.parent
 
-# Load .env file from code folder or workspace root if present
+# Load .env file from code folder or workspace root
 load_dotenv(BASE_DIR / ".env")
 load_dotenv(WORKSPACE_ROOT / ".env")
 
-# LLM Configurations (OpenRouter / OpenAI)
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
-OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://openrouter.ai/api/v1")
-LLM_MODEL = os.getenv("LLM_MODEL", "nvidia/nemotron-3.5-lightning:free")
+# ---------------------------------------------------------------------------
+# LLM / Orchestrator Configuration (OpenRouter Production Grade)
+# ---------------------------------------------------------------------------
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "").strip()
+OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://openrouter.ai/api/v1").strip()
+
+# Target production models: 'anthropic/claude-3.5-sonnet' or 'openai/gpt-4o'
+# Default fallback to configured model in .env or Claude 3.5 Sonnet
+LLM_MODEL = os.getenv("LLM_MODEL", "anthropic/claude-3.5-sonnet").strip()
 LLM_TEMPERATURE = float(os.getenv("LLM_TEMPERATURE", "0.0"))
 
-# Vision-Language Model Configuration (Free VLM on OpenRouter, or gpt-4o-mini / Claude Sonnet)
-VISION_MODEL = os.getenv("VISION_MODEL", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free")
+# Vision-Language Model Configuration
+VISION_MODEL = os.getenv("VISION_MODEL", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free").strip()
 
-# System Tesseract OCR Command Path (if installed as a binary, e.g. C:\Program Files\Tesseract-OCR\tesseract.exe)
-TESSERACT_CMD = os.getenv("TESSERACT_CMD", "")
+# ---------------------------------------------------------------------------
+# Embeddings Configurations (Voyage AI / Local ONNX)
+# ---------------------------------------------------------------------------
+# Provider: 'voyage' (production voyage-large-2) or 'local' (zero-cost ONNX all-MiniLM-L6-v2)
+EMBEDDING_PROVIDER = os.getenv("EMBEDDING_PROVIDER", "voyage").lower().strip()
+VOYAGE_API_KEY = os.getenv("VOYAGE_API_KEY", "").strip()
+EMBEDDING_API_KEY = os.getenv("EMBEDDING_API_KEY", VOYAGE_API_KEY).strip()
+EMBEDDING_BASE_URL = os.getenv("EMBEDDING_BASE_URL", "https://api.voyageai.com/v1").strip()
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "voyage-large-2").strip()
 
-# Embeddings Configurations
-# EMBEDDING_PROVIDER can be 'local' (free ONNX, no API key needed) or 'openai' / 'voyage'
-EMBEDDING_PROVIDER = os.getenv("EMBEDDING_PROVIDER", "local").lower()
-EMBEDDING_API_KEY = os.getenv("EMBEDDING_API_KEY", "")
-EMBEDDING_BASE_URL = os.getenv("EMBEDDING_BASE_URL", "https://api.openai.com/v1")
-EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "text-embedding-3-small")
+# ---------------------------------------------------------------------------
+# Knowledge Graph Configuration (NetworkX Local & Optional Neo4j)
+# ---------------------------------------------------------------------------
+KG_PERSIST_PATH = BASE_DIR / "ashen_knowledge_graph.json"
+NEO4J_URI = os.getenv("NEO4J_URI", "").strip()
+NEO4J_USERNAME = os.getenv("NEO4J_USERNAME", "neo4j").strip()
+NEO4J_PASSWORD = os.getenv("NEO4J_PASSWORD", "").strip()
 
-# ChromaDB Configurations (Local persistence vs Chroma Cloud)
-CHROMA_HOST = os.getenv("CHROMA_HOST", "")
-CHROMA_API_KEY = os.getenv("CHROMA_API_KEY", "")
-CHROMA_TENANT = os.getenv("CHROMA_TENANT", "")
-CHROMA_DATABASE = os.getenv("CHROMA_DATABASE", "default_database")
+# ---------------------------------------------------------------------------
+# ChromaDB Configurations (Local Persistence)
+# ---------------------------------------------------------------------------
+CHROMA_HOST = os.getenv("CHROMA_HOST", "").strip()
+CHROMA_API_KEY = os.getenv("CHROMA_API_KEY", "").strip()
+CHROMA_TENANT = os.getenv("CHROMA_TENANT", "").strip()
+CHROMA_DATABASE = os.getenv("CHROMA_DATABASE", "AI_Hackathon").strip()
 CHROMA_PERSIST_DIR = Path(os.getenv("CHROMA_PERSIST_DIR", str(BASE_DIR / "chroma_db"))).resolve()
-CHROMA_COLLECTION_NAME = os.getenv("CHROMA_COLLECTION_NAME", "ashen_lore")
+CHROMA_COLLECTION_NAME = os.getenv("CHROMA_COLLECTION_NAME", "ashen_lore").strip()
 
-# Ingestion Directories: checks wiki, ephemera, chronicles, codex
+# ---------------------------------------------------------------------------
+# OCR System-level Commands
+# ---------------------------------------------------------------------------
+TESSERACT_CMD = os.getenv("TESSERACT_CMD", "").strip()
+
+# ---------------------------------------------------------------------------
+# Archive Document and Image Directories
+# ---------------------------------------------------------------------------
 DEFAULT_DATA_DIRS = [
     BASE_DIR / "data" / "wiki",
     BASE_DIR / "data" / "ephemera",
@@ -61,7 +86,6 @@ DEFAULT_DATA_DIRS = [
     WORKSPACE_ROOT / "Ashen_Era_Archive" / "Ashen_Era_Archive" / "codex",
 ]
 
-# Image Directories containing plates, portraits, heraldry, and landscapes
 DEFAULT_IMAGE_DIRS = [
     BASE_DIR / "data" / "images",
     WORKSPACE_ROOT / "data" / "images",
@@ -70,12 +94,10 @@ DEFAULT_IMAGE_DIRS = [
     WORKSPACE_ROOT / "Ashen_Era_Archive" / "Ashen_Era_Archive" / "codex" / "images",
 ]
 
-# Chunking Parameters
+# Chunking & Search Limits
 CHUNK_SIZE_TOKENS = int(os.getenv("CHUNK_SIZE_TOKENS", "500"))
 CHUNK_OVERLAP_TOKENS = int(os.getenv("CHUNK_OVERLAP_TOKENS", "50"))
-
-# Agent Loop Limit
-MAX_AGENT_ITERATIONS = int(os.getenv("MAX_AGENT_ITERATIONS", "5"))
+MAX_AGENT_ITERATIONS = int(os.getenv("MAX_AGENT_ITERATIONS", "6"))
 
 
 def is_chroma_cloud() -> bool:
@@ -85,3 +107,29 @@ def is_chroma_cloud() -> bool:
         and CHROMA_API_KEY
         and CHROMA_API_KEY != "YOUR_API_KEY"
     )
+
+
+def validate_production_config() -> dict:
+    """
+    Validates mandatory keys and settings for production deployment.
+    Returns status dictionary with warnings and errors.
+    """
+    issues = {"errors": [], "warnings": []}
+
+    if not OPENAI_API_KEY:
+        issues["errors"].append(
+            "OPENAI_API_KEY is missing. Required for LLM reasoning and Vision analysis."
+        )
+
+    if EMBEDDING_PROVIDER == "voyage" and not VOYAGE_API_KEY and not EMBEDDING_API_KEY:
+        issues["warnings"].append(
+            "EMBEDDING_PROVIDER is set to 'voyage' but VOYAGE_API_KEY is empty. "
+            "System will gracefully fallback to local zero-cost ONNX embeddings."
+        )
+
+    if not CHROMA_PERSIST_DIR.exists():
+        issues["warnings"].append(
+            f"ChromaDB persistence directory '{CHROMA_PERSIST_DIR}' does not exist yet. Run ingestion first."
+        )
+
+    return issues

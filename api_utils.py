@@ -30,9 +30,14 @@ def is_retryable_exception(exc: BaseException) -> bool:
     exc_name = type(exc).__name__
     exc_str = str(exc).lower()
 
+    # Do not retry hard daily quota exhaustion or insufficient balance
+    if any(k in exc_str for k in ("free-models-per-day", "daily limit", "insufficient_quota", "add credits", "daily reset")):
+        return False
+
     # Rate limits (OpenAI, OpenRouter, Voyage)
     if "ratelimit" in exc_name.lower() or "429" in exc_str:
         return True
+
 
     # Network timeouts and connection drops
     if any(k in exc_name.lower() for k in ("timeout", "connectionerror", "apiconnection")):

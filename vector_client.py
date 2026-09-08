@@ -60,25 +60,11 @@ class ResilientEmbeddingsWrapper(Embeddings):
 def get_embedding_function() -> Embeddings:
     """
     Returns the configured embedding instance wrapped with retry resilience.
-    Defaults to local zero-cost ONNX embeddings if provider is 'local'
-    or if no external API key is provided.
+    Uses Voyage AI (voyage-large-2) if configured, or local ONNX embeddings.
     """
-    if config.EMBEDDING_PROVIDER == "local" or not config.EMBEDDING_API_KEY:
-        logger.info("Using zero-cost local ONNX embeddings (all-MiniLM-L6-v2).")
-        raw_emb = LocalChromaEmbeddings()
-    else:
-        logger.info(
-            "Using API embeddings: model='%s', endpoint='%s'",
-            config.EMBEDDING_MODEL,
-            config.EMBEDDING_BASE_URL,
-        )
-        raw_emb = OpenAIEmbeddings(
-            model=config.EMBEDDING_MODEL,
-            api_key=config.EMBEDDING_API_KEY,
-            base_url=config.EMBEDDING_BASE_URL,
-            check_embedding_ctx_length=False,
-        )
-    return ResilientEmbeddingsWrapper(raw_emb)
+    from llm_setup import get_embedding_model
+    return get_embedding_model()
+
 
 
 def get_chroma_vector_store(reset: bool = False) -> Chroma:

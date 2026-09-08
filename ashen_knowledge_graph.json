@@ -1,0 +1,4007 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "name": "Aldous Wrenfield the Last Warden",
+      "type": "Character",
+      "source_file": "aldous_wrenfield_the_last_warden.md",
+      "role": "Reliquary Keeper",
+      "born": "315 AS",
+      "id": "Aldous Wrenfield the Last Warden"
+    },
+    {
+      "name": "The Iron-Ring Cartel",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Iron-Ring Cartel"
+    },
+    {
+      "name": "Fenspire",
+      "type": "Location",
+      "source_file": "fenspire.md",
+      "classification": "Core location",
+      "garrison strength": "3742",
+      "status": "Garrisoned",
+      "id": "Fenspire"
+    },
+    {
+      "name": "Iron-Ring Cartel",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Iron-Ring Cartel"
+    },
+    {
+      "name": "Thessaly Coldwater",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Thessaly Coldwater"
+    },
+    {
+      "name": "The Silent Psalter",
+      "type": "Artifact",
+      "source_file": "the_silent_psalter.md",
+      "id": "The Silent Psalter"
+    },
+    {
+      "name": "Ashfall Colossus (creature)",
+      "type": "Creature",
+      "source_file": "ashfall_colossus.md",
+      "id": "Ashfall Colossus (creature)"
+    },
+    {
+      "name": "Embermarch",
+      "type": "Location",
+      "source_file": "embermarch.md",
+      "classification": "Core location",
+      "garrison strength": "4063",
+      "status": "Garrisoned",
+      "id": "Embermarch"
+    },
+    {
+      "name": "The Purge of Blackport",
+      "type": "Conflict",
+      "source_file": "the_purge_of_blackport.md",
+      "id": "The Purge of Blackport"
+    },
+    {
+      "name": "Ashfall Colossus",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Ashfall Colossus"
+    },
+    {
+      "name": "Ashreach",
+      "type": "Location",
+      "source_file": "ashreach.md",
+      "garrison strength": "2598",
+      "status": "Contested",
+      "id": "Ashreach"
+    },
+    {
+      "name": "The Weeping Marshes",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Weeping Marshes"
+    },
+    {
+      "name": "The Bleeding Crown",
+      "type": "Faction",
+      "source_file": "the_bleeding_crown.md",
+      "doctrine": "Royalist remnant fighting to restore the shattered monarchy",
+      "id": "The Bleeding Crown"
+    },
+    {
+      "name": "Annals/Codex",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Annals/Codex"
+    },
+    {
+      "name": "Blackford",
+      "type": "Location",
+      "source_file": "blackford.md",
+      "garrison strength": "3065",
+      "status": "Contested",
+      "id": "Blackford"
+    },
+    {
+      "name": "The Pale Coast",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Pale Coast"
+    },
+    {
+      "name": "Brannoc Ironmere the Red-Handed",
+      "type": "Character",
+      "source_file": "brannoc_ironmere_the_red_handed.md",
+      "role": "Sellsword Captain",
+      "born": "255 AS",
+      "id": "Brannoc Ironmere the Red-Handed"
+    },
+    {
+      "name": "Korvath Nightbrook",
+      "type": "Character",
+      "source_file": "korvath_nightbrook.md",
+      "role": "Smuggler",
+      "born": "348 AS",
+      "id": "Korvath Nightbrook"
+    },
+    {
+      "name": "Bleeding Crown",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Bleeding Crown"
+    },
+    {
+      "name": "The Thrice-Bound Edge",
+      "type": "Artifact",
+      "source_file": "the_thrice_bound_edge.md",
+      "id": "The Thrice-Bound Edge"
+    },
+    {
+      "name": "The Accord of Mournthrone",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Accord of Mournthrone"
+    },
+    {
+      "name": "Edge of Gloamreach",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Edge of Gloamreach"
+    },
+    {
+      "name": "Bryony Nightbrook",
+      "type": "Character",
+      "source_file": "bryony_nightbrook.md",
+      "born": "249 AS",
+      "role": "Quartermaster",
+      "id": "Bryony Nightbrook"
+    },
+    {
+      "name": "Ashen Era",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Ashen Era"
+    },
+    {
+      "name": "Quartermaster",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Quartermaster"
+    },
+    {
+      "name": "Caedmon Fellgard",
+      "type": "Character",
+      "source_file": "caedmon_fellgard.md",
+      "role": "Scribe",
+      "born": "346 AS",
+      "id": "Caedmon Fellgard"
+    },
+    {
+      "name": "Thorncairn",
+      "type": "Location",
+      "source_file": "thorncairn.md",
+      "status": "quarantined",
+      "classification": "core location",
+      "id": "Thorncairn"
+    },
+    {
+      "name": "Caedmon Hollowmere",
+      "type": "Character",
+      "source_file": "caedmon_hollowmere.md",
+      "role": "Choir Novice",
+      "born": "314 AS",
+      "id": "Caedmon Hollowmere"
+    },
+    {
+      "name": "Stormmarch",
+      "type": "Location",
+      "source_file": "stormmarch.md",
+      "garrison strength": "9263",
+      "status": "Quarantined",
+      "id": "Stormmarch"
+    },
+    {
+      "name": "The Ashen Vanguard",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Ashen Vanguard"
+    },
+    {
+      "name": "The Leaden Accord",
+      "type": "Accord",
+      "source_file": "the_leaden_accord.md",
+      "id": "The Leaden Accord"
+    },
+    {
+      "name": "Cerys Sablewood the Ashen",
+      "type": "Character",
+      "source_file": "cerys_sablewood_the_ashen.md",
+      "role": "Major Master of Coin",
+      "born": "330 AS",
+      "id": "Cerys Sablewood the Ashen"
+    },
+    {
+      "name": "Cindermere Hold",
+      "type": "Location",
+      "source_file": "cindermere_hold.md",
+      "garrison strength": "8878",
+      "status": "Abandoned",
+      "id": "Cindermere Hold"
+    },
+    {
+      "name": "The Cinder-Wrought Aegis",
+      "type": "Artifact",
+      "source_file": "the_cinder_wrought_aegis.md",
+      "id": "The Cinder-Wrought Aegis"
+    },
+    {
+      "name": "Halvard Sablewood",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Halvard Sablewood"
+    },
+    {
+      "name": "Chalice of Ashdeep (artifact)",
+      "type": "Artifact",
+      "source_file": "chalice_of_ashdeep.md",
+      "id": "Chalice of Ashdeep (artifact)"
+    },
+    {
+      "name": "Marrowwell Abbey",
+      "type": "Location",
+      "source_file": "marrowwell_abbey.md",
+      "garrison strength": "6656",
+      "status": "Rebuilt; not a core holding",
+      "id": "Marrowwell Abbey"
+    },
+    {
+      "name": "Chalice of Ashdeep",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Chalice of Ashdeep"
+    },
+    {
+      "name": "Crookgate Keep",
+      "type": "Location",
+      "source_file": "crookgate_keep.md",
+      "status": "Contested",
+      "id": "Crookgate Keep"
+    },
+    {
+      "name": "The High Spires",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The High Spires"
+    },
+    {
+      "name": "Cinder Shrike (creature)",
+      "type": "Entity",
+      "source_file": "cinder_shrike.md",
+      "id": "Cinder Shrike (creature)"
+    },
+    {
+      "name": "Mournwatch",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Mournwatch"
+    },
+    {
+      "name": "Corvus Hollowmere the Pale (character)",
+      "type": "Character",
+      "source_file": "corvus_hollowmere_the_pale.md",
+      "role": "Spymaster",
+      "born": "351 AS",
+      "id": "Corvus Hollowmere the Pale (character)"
+    },
+    {
+      "name": "The Silent Choir",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Silent Choir"
+    },
+    {
+      "name": "The Sceptre of Final Winter",
+      "type": "Artifact",
+      "source_file": "the_sceptre_of_final_winter.md",
+      "id": "The Sceptre of Final Winter"
+    },
+    {
+      "name": "Corvus Hollowmere the Pale",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Corvus Hollowmere the Pale"
+    },
+    {
+      "name": "Hesper Wrenfield",
+      "type": "Character",
+      "source_file": "hesper_wrenfield.md",
+      "role": "Outrider",
+      "born": "404 AS",
+      "id": "Hesper Wrenfield"
+    },
+    {
+      "name": "Palewell Abbey",
+      "type": "Location",
+      "source_file": "palewell_abbey.md",
+      "status": "Rebuilt",
+      "garrison strength": "5998",
+      "holding classification": "Not a core holding",
+      "id": "Palewell Abbey"
+    },
+    {
+      "name": "Weeping Marshes",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Weeping Marshes"
+    },
+    {
+      "name": "Crookvale",
+      "type": "Location",
+      "source_file": "crookvale.md",
+      "status": "Rebuilt",
+      "garrison strength": "1004",
+      "id": "Crookvale"
+    },
+    {
+      "name": "House Morvain",
+      "type": "Faction",
+      "source_file": "house_morvain.md",
+      "organization type": "noble house",
+      "doctrine": "Ancient noble dynasty claiming descent from the last Sunder-Kings",
+      "id": "House Morvain"
+    },
+    {
+      "name": "Diadem of Sorrowgate (artifact)",
+      "type": "Artifact",
+      "source_file": "diadem_of_sorrowgate.md",
+      "id": "Diadem of Sorrowgate (artifact)"
+    },
+    {
+      "name": "Diadem of Sorrowgate",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Diadem of Sorrowgate"
+    },
+    {
+      "name": "Gloammarch",
+      "type": "Location",
+      "source_file": "gloammarch.md",
+      "garrison strength": "2148",
+      "status": "Contested",
+      "classification": "Core location",
+      "id": "Gloammarch"
+    },
+    {
+      "name": "Draven Ashgrove",
+      "type": "Character",
+      "source_file": "draven_ashgrove.md",
+      "role": "Lantern-Warden",
+      "born": "382 AS",
+      "status": "Minor character",
+      "id": "Draven Ashgrove"
+    },
+    {
+      "name": "Marrowwatch",
+      "type": "Location",
+      "source_file": "marrowwatch.md",
+      "status": "abandoned",
+      "id": "Marrowwatch"
+    },
+    {
+      "name": "Ederon Coldwater",
+      "type": "Character",
+      "source_file": "ederon_coldwater.md",
+      "role": "Sapper",
+      "born": "391 AS",
+      "id": "Ederon Coldwater"
+    },
+    {
+      "name": "Greyfell Citadel",
+      "type": "Location",
+      "source_file": "greyfell_citadel.md",
+      "status": "Abandoned",
+      "id": "Greyfell Citadel"
+    },
+    {
+      "name": "Ederon Fellgard",
+      "type": "Character",
+      "source_file": "ederon_fellgard.md",
+      "role": "Sapper",
+      "born": "338 AS",
+      "id": "Ederon Fellgard"
+    },
+    {
+      "name": "Edge of Gloamreach (artifact)",
+      "type": "Artifact",
+      "source_file": "edge_of_gloamreach.md",
+      "id": "Edge of Gloamreach (artifact)"
+    },
+    {
+      "name": "Codex",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Codex"
+    },
+    {
+      "name": "Annals",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Annals"
+    },
+    {
+      "name": "Embercrag Fortress",
+      "type": "Location",
+      "source_file": "embercrag_fortress.md",
+      "status": "Abandoned",
+      "id": "Embercrag Fortress"
+    },
+    {
+      "name": "The Shattered Vale",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Shattered Vale"
+    },
+    {
+      "name": "Shattered Vale",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Shattered Vale"
+    },
+    {
+      "name": "Emberdeep",
+      "type": "Location",
+      "source_file": "emberdeep.md",
+      "status": "Abandoned",
+      "id": "Emberdeep"
+    },
+    {
+      "name": "Ossric Ashgrove",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Ossric Ashgrove"
+    },
+    {
+      "name": "Tamsin Greyfen",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Tamsin Greyfen"
+    },
+    {
+      "name": "The Gloaming Reach",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Gloaming Reach"
+    },
+    {
+      "name": "Gloaming Reach",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Gloaming Reach"
+    },
+    {
+      "name": "Orin Veyra",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Orin Veyra"
+    },
+    {
+      "name": "Fenthrone",
+      "type": "Location",
+      "source_file": "fenthrone.md",
+      "garrison strength": "5805 troops",
+      "status": "Garrisoned",
+      "id": "Fenthrone"
+    },
+    {
+      "name": "Pale Coast",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Pale Coast"
+    },
+    {
+      "name": "Voltaire Hollowmere",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Voltaire Hollowmere"
+    },
+    {
+      "name": "Halvard Cindervale",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Halvard Cindervale"
+    },
+    {
+      "name": "Gareth Ironmere",
+      "type": "Character",
+      "source_file": "gareth_ironmere.md",
+      "role": "Executioner",
+      "born": "300 AS",
+      "id": "Gareth Ironmere"
+    },
+    {
+      "name": "Gauntlet of Sorrowfell",
+      "type": "Artifact",
+      "source_file": "gauntlet_of_sorrowfell.md",
+      "id": "Gauntlet of Sorrowfell"
+    },
+    {
+      "name": "Vharencrag Fortress",
+      "type": "Location",
+      "source_file": "vharencrag_fortress.md",
+      "garrison strength": "9478",
+      "status": "Contested",
+      "id": "Vharencrag Fortress"
+    },
+    {
+      "name": "The Ash Wastes",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Ash Wastes"
+    },
+    {
+      "name": "Gloamreach (location)",
+      "type": "Location",
+      "source_file": "gloamreach.md",
+      "garrison strength": "2483",
+      "status": "Quarantined",
+      "id": "Gloamreach (location)"
+    },
+    {
+      "name": "Gloamreach",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Gloamreach"
+    },
+    {
+      "name": "Gravemaw Wyrm",
+      "type": "Creature",
+      "source_file": "gravemaw_wyrm.md",
+      "id": "Gravemaw Wyrm"
+    },
+    {
+      "name": "Brannoc Palefroth",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Brannoc Palefroth"
+    },
+    {
+      "name": "the Shattered Vale",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "the Shattered Vale"
+    },
+    {
+      "name": "Greythrone",
+      "type": "Location",
+      "source_file": "greythrone.md",
+      "garrison strength": "4672 troops",
+      "status": "Contested",
+      "id": "Greythrone"
+    },
+    {
+      "name": "Halvard Vane the Grave-Sworn",
+      "type": "Character",
+      "source_file": "halvard_vane_the_grave_sworn.md",
+      "role": "Seneschal",
+      "born": "338 AS",
+      "id": "Halvard Vane the Grave-Sworn"
+    },
+    {
+      "name": "The Thrice-Bound Lantern",
+      "type": "Artifact",
+      "source_file": "the_thrice_bound_lantern.md",
+      "id": "The Thrice-Bound Lantern"
+    },
+    {
+      "name": "Hollowreach",
+      "type": "Location",
+      "source_file": "hollowreach.md",
+      "status": "Quarantined",
+      "id": "Hollowreach"
+    },
+    {
+      "name": "Ignatz Fellgard",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Ignatz Fellgard"
+    },
+    {
+      "name": "Nymeria Palefroth",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Nymeria Palefroth"
+    },
+    {
+      "name": "Halvard Crowhurst",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Halvard Crowhurst"
+    },
+    {
+      "name": "Hollowvale",
+      "type": "Location",
+      "source_file": "hollowvale.md",
+      "garrison strength": "7594 troops",
+      "status": "Garrisoned",
+      "id": "Hollowvale"
+    },
+    {
+      "name": "Blood-Moor",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Blood-Moor"
+    },
+    {
+      "name": "Ironfell Citadel",
+      "type": "Location",
+      "source_file": "ironfell_citadel.md",
+      "classification": "Core location",
+      "garrison strength": "1096",
+      "status": "Quarantined",
+      "id": "Ironfell Citadel"
+    },
+    {
+      "name": "The War of Endless Vigil",
+      "type": "Conflict",
+      "source_file": "the_war_of_endless_vigil.md",
+      "id": "The War of Endless Vigil"
+    },
+    {
+      "name": "Isolde Thornwald",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Isolde Thornwald"
+    },
+    {
+      "name": "Castellan Fellgard",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Castellan Fellgard"
+    },
+    {
+      "name": "Sunder-Kings",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Sunder-Kings"
+    },
+    {
+      "name": "Ignatz Ashgrove the Oathless",
+      "type": "Character",
+      "source_file": "ignatz_ashgrove_the_oathless.md",
+      "role": "Major Warden-Commander",
+      "born": "258 AS",
+      "id": "Ignatz Ashgrove the Oathless"
+    },
+    {
+      "name": "The Hollow Edge",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Hollow Edge"
+    },
+    {
+      "name": "Isolde Fellgard the Unforgiven",
+      "type": "Character",
+      "source_file": "isolde_fellgard_the_unforgiven.md",
+      "role": "Blood-Mage",
+      "status": "Major character",
+      "born": "286 AS",
+      "id": "Isolde Fellgard the Unforgiven"
+    },
+    {
+      "name": "Ignatz Marrowgate",
+      "type": "Character",
+      "source_file": "ignatz_marrowgate.md",
+      "role": "Quartermaster",
+      "born": "425 AS",
+      "id": "Ignatz Marrowgate"
+    },
+    {
+      "name": "Malchior Cindervale the Flame-Touched",
+      "type": "Character",
+      "source_file": "malchior_cindervale_the_flame_touched.md",
+      "role": "Arch-Prelate",
+      "born": "289 AS",
+      "id": "Malchior Cindervale the Flame-Touched"
+    },
+    {
+      "name": "Ignatz Cindervale",
+      "type": "Character",
+      "source_file": "ignatz_cindervale.md",
+      "role": "Falconer",
+      "born": "274 AS",
+      "id": "Ignatz Cindervale"
+    },
+    {
+      "name": "Isolde Mournvale (character)",
+      "type": "Character",
+      "source_file": "isolde_mournvale.md",
+      "role": "Falconer",
+      "born": "341 AS",
+      "id": "Isolde Mournvale (character)"
+    },
+    {
+      "name": "Isolde Mournvale",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Isolde Mournvale"
+    },
+    {
+      "name": "Isolde Nightbrook",
+      "type": "Character",
+      "source_file": "isolde_nightbrook.md",
+      "status": "Minor character",
+      "role": "Herbalist",
+      "born": "401 AS",
+      "id": "Isolde Nightbrook"
+    },
+    {
+      "name": "Korvath Greyfen",
+      "type": "Character",
+      "source_file": "korvath_greyfen.md",
+      "role": "Smuggler",
+      "born": "289 AS",
+      "id": "Korvath Greyfen"
+    },
+    {
+      "name": "Lantern Moth Swarm (creature)",
+      "type": "Conflict",
+      "source_file": "lantern_moth_swarm.md",
+      "id": "Lantern Moth Swarm (creature)"
+    },
+    {
+      "name": "Lantern Moth Swarm",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Lantern Moth Swarm"
+    },
+    {
+      "name": "Lysandra Ashgrove",
+      "type": "Character",
+      "source_file": "lysandra_ashgrove.md",
+      "role": "Quartermaster",
+      "born": "219 AS",
+      "id": "Lysandra Ashgrove"
+    },
+    {
+      "name": "Maelis Greyfen",
+      "type": "Character",
+      "source_file": "maelis_greyfen.md",
+      "role": "Toll-Reeve",
+      "born": "267 AS",
+      "id": "Maelis Greyfen"
+    },
+    {
+      "name": "Maelis Harrowick the Pale",
+      "type": "Character",
+      "source_file": "maelis_harrowick_the_pale.md",
+      "role": "Court Chronicler",
+      "born": "340 AS",
+      "id": "Maelis Harrowick the Pale"
+    },
+    {
+      "name": "Court Chronicler",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Court Chronicler"
+    },
+    {
+      "name": "The Psalter of Seven Sorrows",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Psalter of Seven Sorrows"
+    },
+    {
+      "name": "Maelis Wrenfield",
+      "type": "Character",
+      "source_file": "maelis_wrenfield.md",
+      "role": "Gaoler",
+      "born": "393 AS",
+      "id": "Maelis Wrenfield"
+    },
+    {
+      "name": "Marsh Revenant (creature)",
+      "type": "Creature",
+      "source_file": "marsh_revenant.md",
+      "id": "Marsh Revenant (creature)"
+    },
+    {
+      "name": "Marsh Revenant",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Marsh Revenant"
+    },
+    {
+      "name": "Morwenna Ashgrove",
+      "type": "Character",
+      "source_file": "morwenna_ashgrove.md",
+      "role": "Fleet Admiral",
+      "born": "288 AS",
+      "id": "Morwenna Ashgrove"
+    },
+    {
+      "name": "Sabelle Mournvale the Twice-Crowned",
+      "type": "Character",
+      "source_file": "sabelle_mournvale_the_twice_crowned.md",
+      "role": "High Inquisitor",
+      "born": "263 AS",
+      "id": "Sabelle Mournvale the Twice-Crowned"
+    },
+    {
+      "name": "Morwenna Morvain",
+      "type": "Character",
+      "source_file": "morwenna_morvain.md",
+      "role": "Gaoler",
+      "born": "258 AS",
+      "id": "Morwenna Morvain"
+    },
+    {
+      "name": "Morwenna Vane",
+      "type": "Character",
+      "source_file": "morwenna_vane.md",
+      "role": "Scribe",
+      "born": "328 AS",
+      "id": "Morwenna Vane"
+    },
+    {
+      "name": "Morwenna Vosgard",
+      "type": "Character",
+      "source_file": "morwenna_vosgard.md",
+      "role": "Sapper",
+      "born": "296 AS",
+      "id": "Morwenna Vosgard"
+    },
+    {
+      "name": "Mournwatch (location)",
+      "type": "Location",
+      "source_file": "mournwatch.md",
+      "status": "Garrisoned",
+      "id": "Mournwatch (location)"
+    },
+    {
+      "name": "Ossric Ravensmoor",
+      "type": "Character",
+      "source_file": "ossric_ravensmoor.md",
+      "role": "Gaoler",
+      "born": "267 AS",
+      "id": "Ossric Ravensmoor"
+    },
+    {
+      "name": "Ossric Wrenfield (character)",
+      "type": "Character",
+      "source_file": "ossric_wrenfield.md",
+      "role": "Gaoler",
+      "born": "406 AS",
+      "id": "Ossric Wrenfield (character)"
+    },
+    {
+      "name": "Lucan Hollowmere",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Lucan Hollowmere"
+    },
+    {
+      "name": "Pale Stag of Omens",
+      "type": "Creature",
+      "source_file": "pale_stag_of_omens.md",
+      "id": "Pale Stag of Omens"
+    },
+    {
+      "name": "The Winter Reckoning",
+      "type": "Conflict",
+      "source_file": "the_winter_reckoning.md",
+      "id": "The Winter Reckoning"
+    },
+    {
+      "name": "Ravena Harrowick (character)",
+      "type": "Character",
+      "source_file": "ravena_harrowick.md",
+      "role": "Choir Novice",
+      "born": "223 AS",
+      "id": "Ravena Harrowick (character)"
+    },
+    {
+      "name": "Ravena Harrowick",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Ravena Harrowick"
+    },
+    {
+      "name": "Choir Novice",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Choir Novice"
+    },
+    {
+      "name": "Ravena Stormwell",
+      "type": "Character",
+      "source_file": "ravena_stormwell.md",
+      "role": "Standard-Bearer",
+      "born": "274 AS",
+      "id": "Ravena Stormwell"
+    },
+    {
+      "name": "Vharenford",
+      "type": "Location",
+      "source_file": "vharenford.md",
+      "classification": "Core location",
+      "garrison strength": "3637",
+      "status": "garrisoned",
+      "id": "Vharenford"
+    },
+    {
+      "name": "Sabelle Blackspire (character)",
+      "type": "Character",
+      "source_file": "sabelle_blackspire.md",
+      "born": "341 AS",
+      "role": "Quartermaster",
+      "id": "Sabelle Blackspire (character)"
+    },
+    {
+      "name": "The Crown of Burned Names",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "The Crown of Burned Names"
+    },
+    {
+      "name": "Salt-Blind Leviathan (creature)",
+      "type": "Location",
+      "source_file": "salt_blind_leviathan.md",
+      "classification": "Creature",
+      "id": "Salt-Blind Leviathan (creature)"
+    },
+    {
+      "name": "Salt-Blind Leviathan",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Salt-Blind Leviathan"
+    },
+    {
+      "name": "Serathiel Vane (character)",
+      "type": "Character",
+      "source_file": "serathiel_vane.md",
+      "role": "Sapper",
+      "born": "399 AS",
+      "id": "Serathiel Vane (character)"
+    },
+    {
+      "name": "Sapper",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Sapper"
+    },
+    {
+      "name": "Serathiel Vane",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Serathiel Vane"
+    },
+    {
+      "name": "Ash Wastes",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Ash Wastes"
+    },
+    {
+      "name": "The Accord of Mournthrone (conflict)",
+      "type": "Accord",
+      "source_file": "the_accord_of_mournthrone.md",
+      "id": "The Accord of Mournthrone (conflict)"
+    },
+    {
+      "name": "Mournthrone",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Mournthrone"
+    },
+    {
+      "name": "Ashen Vanguard",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Ashen Vanguard"
+    },
+    {
+      "name": "The Ashen Vanguard (faction)",
+      "type": "Faction",
+      "source_file": "the_ashen_vanguard.md",
+      "doctrine": "Militant order sworn to contain the Ley-ruins left by the Sundering",
+      "id": "The Ashen Vanguard (faction)"
+    },
+    {
+      "name": "The War of Drowned Light",
+      "type": "Conflict",
+      "source_file": "the_war_of_drowned_light.md",
+      "id": "The War of Drowned Light"
+    },
+    {
+      "name": "Sundering",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Sundering"
+    },
+    {
+      "name": "Ley-ruins",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Ley-ruins"
+    },
+    {
+      "name": "Corvus Duskbane",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Corvus Duskbane"
+    },
+    {
+      "name": "The Crown of Burned Names (artifact)",
+      "type": "Artifact",
+      "source_file": "the_crown_of_burned_names.md",
+      "id": "The Crown of Burned Names (artifact)"
+    },
+    {
+      "name": "The Hollow Edge (artifact)",
+      "type": "Artifact",
+      "source_file": "the_hollow_edge.md",
+      "id": "The Hollow Edge (artifact)"
+    },
+    {
+      "name": "The Iron-Ring Cartel (faction)",
+      "type": "Faction",
+      "source_file": "the_iron_ring_cartel.md",
+      "doctrine": "Mercantile league running contraband through the ruined trade roads.",
+      "id": "The Iron-Ring Cartel (faction)"
+    },
+    {
+      "name": "The Psalter of Seven Sorrows (artifact)",
+      "type": "Artifact",
+      "source_file": "the_psalter_of_seven_sorrows.md",
+      "id": "The Psalter of Seven Sorrows (artifact)"
+    },
+    {
+      "name": "Blackport",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Blackport"
+    },
+    {
+      "name": "The Silent Choir (faction)",
+      "type": "Faction",
+      "source_file": "the_silent_choir.md",
+      "organization type": "Priesthood",
+      "doctrine": "Secretive priesthood that records, censors, and rewrites history",
+      "id": "The Silent Choir (faction)"
+    },
+    {
+      "name": "Thorn Wraith (creature)",
+      "type": "Creature",
+      "source_file": "thorn_wraith.md",
+      "id": "Thorn Wraith (creature)"
+    },
+    {
+      "name": "Thorn Wraith",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Thorn Wraith"
+    },
+    {
+      "name": "Vault Chitin (creature)",
+      "type": "Creature",
+      "source_file": "vault_chitin.md",
+      "id": "Vault Chitin (creature)"
+    },
+    {
+      "name": "Vault Chitin",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Vault Chitin"
+    },
+    {
+      "name": "Silent Choir",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Silent Choir"
+    },
+    {
+      "name": "High Spires",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "High Spires"
+    },
+    {
+      "name": "Weeping Lurker (creature)",
+      "type": "Creature",
+      "source_file": "weeping_lurker.md",
+      "id": "Weeping Lurker (creature)"
+    },
+    {
+      "name": "Weeping Lurker",
+      "type": "Entity",
+      "source_file": "inferred",
+      "id": "Weeping Lurker"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Aldous Wrenfield the Last Warden",
+      "target": "The Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Aldous Wrenfield the Last Warden",
+      "target": "Fenspire",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Aldous Wrenfield the Last Warden",
+      "target": "Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Aldous Wrenfield the Last Warden",
+      "target": "Thessaly Coldwater",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Aldous Wrenfield the Last Warden",
+      "target": "The Silent Psalter",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Fenspire",
+      "target": "Gloaming Reach",
+      "key": 0
+    },
+    {
+      "relation": "HAS_PERSONNEL",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel",
+      "source": "Fenspire",
+      "target": "Orin Veyra",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Fenspire",
+      "target": "The Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Psalter",
+      "target": "Fenspire",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Psalter",
+      "target": "Marrowwatch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ashfall Colossus (creature)",
+      "target": "Embermarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ashfall Colossus (creature)",
+      "target": "The Purge of Blackport",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ashfall Colossus (creature)",
+      "target": "Ashfall Colossus",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Embermarch",
+      "target": "The Gloaming Reach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Embermarch",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Related region and year",
+      "source": "The Purge of Blackport",
+      "target": "Gloamreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Purge of Blackport",
+      "target": "Fenspire",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Purge of Blackport",
+      "target": "Blackport",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Purge of Blackport",
+      "target": "Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Ashreach",
+      "target": "The Weeping Marshes",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ashreach",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ashreach",
+      "target": "Annals/Codex",
+      "key": 0
+    },
+    {
+      "relation": "SEATED_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Seat",
+      "source": "The Bleeding Crown",
+      "target": "Blackford",
+      "key": 0
+    },
+    {
+      "relation": "BELLIGERENT_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Belligerent in",
+      "source": "The Bleeding Crown",
+      "target": "The War of Endless Vigil",
+      "key": 0
+    },
+    {
+      "relation": "BELLIGERENT_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Belligerent in",
+      "source": "The Bleeding Crown",
+      "target": "The Accord of Mournthrone",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Bleeding Crown",
+      "target": "Halvard Sablewood",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Bleeding Crown",
+      "target": "Corvus Duskbane",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Blackford",
+      "target": "The Pale Coast",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Blackford",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Brannoc Ironmere the Red-Handed",
+      "target": "Korvath Nightbrook",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Brannoc Ironmere the Red-Handed",
+      "target": "Blackford",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Brannoc Ironmere the Red-Handed",
+      "target": "Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Brannoc Ironmere the Red-Handed",
+      "target": "The Thrice-Bound Edge",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Brannoc Ironmere the Red-Handed",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Brannoc Ironmere the Red-Handed",
+      "target": "The Accord of Mournthrone",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Brannoc Ironmere the Red-Handed",
+      "target": "Edge of Gloamreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Korvath Nightbrook",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Korvath Nightbrook",
+      "target": "Fenthrone",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Korvath Nightbrook",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Thrice-Bound Edge",
+      "target": "Hollowreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Thrice-Bound Edge",
+      "target": "Crookvale",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of Service",
+      "source": "Bryony Nightbrook",
+      "target": "Ashreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Bryony Nightbrook",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Bryony Nightbrook",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Bryony Nightbrook",
+      "target": "Quartermaster",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Caedmon Fellgard",
+      "target": "Thorncairn",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Caedmon Fellgard",
+      "target": "The Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Thorncairn",
+      "target": "Gloaming Reach",
+      "key": 0
+    },
+    {
+      "relation": "RULED_BY",
+      "weight": 1.0,
+      "evidence": "Infobox: Ruler",
+      "source": "Thorncairn",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Caedmon Hollowmere",
+      "target": "Stormmarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Caedmon Hollowmere",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Caedmon Hollowmere",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Caedmon Hollowmere",
+      "target": "The Leaden Accord",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Stormmarch",
+      "target": "Ash Wastes",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Stormmarch",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Leaden Accord",
+      "target": "Voltaire Hollowmere",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Leaden Accord",
+      "target": "Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Leaden Accord",
+      "target": "Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Leaden Accord",
+      "target": "Cindermere Hold",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Leaden Accord",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Leaden Accord",
+      "target": "The Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Leaden Accord",
+      "target": "Palewell Abbey",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Leaden Accord",
+      "target": "Vharencrag Fortress",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Leaden Accord",
+      "target": "Greyfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Cerys Sablewood the Ashen",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Cerys Sablewood the Ashen",
+      "target": "Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Cerys Sablewood the Ashen",
+      "target": "Cindermere Hold",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Cerys Sablewood the Ashen",
+      "target": "The Cinder-Wrought Aegis",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Cerys Sablewood the Ashen",
+      "target": "Halvard Sablewood",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Cindermere Hold",
+      "target": "The High Spires",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Cindermere Hold",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Cinder-Wrought Aegis",
+      "target": "Annals/Codex",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Cinder-Wrought Aegis",
+      "target": "Sundering",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Cinder-Wrought Aegis",
+      "target": "Embermarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Cinder-Wrought Aegis",
+      "target": "Gloamreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Chalice of Ashdeep (artifact)",
+      "target": "Marrowwell Abbey",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Chalice of Ashdeep (artifact)",
+      "target": "Chalice of Ashdeep",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Chalice of Ashdeep (artifact)",
+      "target": "Crookgate Keep",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Marrowwell Abbey",
+      "target": "The Gloaming Reach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Marrowwell Abbey",
+      "target": "Codex",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Marrowwell Abbey",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Marrowwell Abbey",
+      "target": "Annals",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Crookgate Keep",
+      "target": "The Weeping Marshes",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Crookgate Keep",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Crookgate Keep",
+      "target": "Weeping Marshes",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Cinder Shrike (creature)",
+      "target": "Mournwatch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Corvus Hollowmere the Pale (character)",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Corvus Hollowmere the Pale (character)",
+      "target": "The Sceptre of Final Winter",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Corvus Hollowmere the Pale (character)",
+      "target": "Corvus Hollowmere the Pale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Corvus Hollowmere the Pale (character)",
+      "target": "Hesper Wrenfield",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Corvus Hollowmere the Pale (character)",
+      "target": "Palewell Abbey",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Sceptre of Final Winter",
+      "target": "Palewell Abbey",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Sceptre of Final Winter",
+      "target": "Emberdeep",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Hesper Wrenfield",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at",
+      "source": "Hesper Wrenfield",
+      "target": "Stormmarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Hesper Wrenfield",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Palewell Abbey",
+      "target": "The Pale Coast",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Palewell Abbey",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Palewell Abbey",
+      "target": "Lucan Hollowmere",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Crookvale",
+      "target": "The High Spires",
+      "key": 0
+    },
+    {
+      "relation": "RULED_BY",
+      "weight": 1.0,
+      "evidence": "Infobox: Ruler",
+      "source": "Crookvale",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Crookvale",
+      "target": "Thessaly Coldwater",
+      "key": 0
+    },
+    {
+      "relation": "SEATED_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Seat",
+      "source": "House Morvain",
+      "target": "Ironfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "BELLIGERENT_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Belligerent in",
+      "source": "House Morvain",
+      "target": "The War of Endless Vigil",
+      "key": 0
+    },
+    {
+      "relation": "BELLIGERENT_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Belligerent in",
+      "source": "House Morvain",
+      "target": "The Purge of Blackport",
+      "key": 0
+    },
+    {
+      "relation": "HAS_MEMBER",
+      "weight": 1.0,
+      "evidence": "Infobox: Known members",
+      "source": "House Morvain",
+      "target": "Nymeria Palefroth",
+      "key": 0
+    },
+    {
+      "relation": "HAS_MEMBER",
+      "weight": 1.0,
+      "evidence": "Infobox: Known members",
+      "source": "House Morvain",
+      "target": "Isolde Thornwald",
+      "key": 0
+    },
+    {
+      "relation": "HAS_MEMBER",
+      "weight": 1.0,
+      "evidence": "Infobox: Known members",
+      "source": "House Morvain",
+      "target": "Castellan Fellgard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "House Morvain",
+      "target": "Sunder-Kings",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Diadem of Sorrowgate (artifact)",
+      "target": "Diadem of Sorrowgate",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Diadem of Sorrowgate (artifact)",
+      "target": "Gloammarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Diadem of Sorrowgate (artifact)",
+      "target": "Thorncairn",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Gloammarch",
+      "target": "The Ash Wastes",
+      "key": 0
+    },
+    {
+      "relation": "RULED_BY",
+      "weight": 1.0,
+      "evidence": "Infobox: Ruler",
+      "source": "Gloammarch",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Draven Ashgrove",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Draven Ashgrove",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Draven Ashgrove",
+      "target": "Marrowwatch",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Marrowwatch",
+      "target": "The Ash Wastes",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Marrowwatch",
+      "target": "Castellan Fellgard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Marrowwatch",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Ederon Coldwater",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at",
+      "source": "Ederon Coldwater",
+      "target": "Greyfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ederon Coldwater",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Greyfell Citadel",
+      "target": "The Shattered Vale",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at Greyfell Citadel",
+      "source": "Greyfell Citadel",
+      "target": "Brannoc Palefroth",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Greyfell Citadel",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Greyfell Citadel",
+      "target": "the Shattered Vale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ederon Fellgard",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ederon Fellgard",
+      "target": "The Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ederon Fellgard",
+      "target": "Greyfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Edge of Gloamreach (artifact)",
+      "target": "Codex",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Edge of Gloamreach (artifact)",
+      "target": "Annals",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Edge of Gloamreach (artifact)",
+      "target": "Blackford",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Edge of Gloamreach (artifact)",
+      "target": "Edge of Gloamreach",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Embercrag Fortress",
+      "target": "The Shattered Vale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Embercrag Fortress",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Embercrag Fortress",
+      "target": "Shattered Vale",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Emberdeep",
+      "target": "The Shattered Vale",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at Emberdeep",
+      "source": "Emberdeep",
+      "target": "Ossric Ashgrove",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Emberdeep",
+      "target": "Annals/Codex",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Emberdeep",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Emberdeep",
+      "target": "Tamsin Greyfen",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel",
+      "source": "Orin Veyra",
+      "target": "Fenspire",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Fenthrone",
+      "target": "Pale Coast",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Fenthrone",
+      "target": "Voltaire Hollowmere",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Fenthrone",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Fenthrone",
+      "target": "Halvard Cindervale",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Gareth Ironmere",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gareth Ironmere",
+      "target": "Marrowwell Abbey",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gauntlet of Sorrowfell",
+      "target": "Codex",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gauntlet of Sorrowfell",
+      "target": "Annals",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gauntlet of Sorrowfell",
+      "target": "Vharencrag Fortress",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gauntlet of Sorrowfell",
+      "target": "Greyfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Vharencrag Fortress",
+      "target": "The High Spires",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at the fortress",
+      "source": "Vharencrag Fortress",
+      "target": "Halvard Sablewood",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Vharencrag Fortress",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Vharencrag Fortress",
+      "target": "Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Vharencrag Fortress",
+      "target": "High Spires",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Gloamreach (location)",
+      "target": "Pale Coast",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gloamreach (location)",
+      "target": "Codex",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gloamreach (location)",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gloamreach (location)",
+      "target": "Gloamreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gloamreach (location)",
+      "target": "Annals",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Gravemaw Wyrm",
+      "target": "Marrowwell Abbey",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Greythrone",
+      "target": "Gloaming Reach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Greythrone",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Greythrone",
+      "target": "The Gloaming Reach",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Allegiance",
+      "source": "Halvard Vane the Grave-Sworn",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Halvard Vane the Grave-Sworn",
+      "target": "Crookvale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Halvard Vane the Grave-Sworn",
+      "target": "The Thrice-Bound Lantern",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Halvard Vane the Grave-Sworn",
+      "target": "Halvard Sablewood",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Thrice-Bound Lantern",
+      "target": "Hollowvale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Thrice-Bound Lantern",
+      "target": "Stormmarch",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Hollowreach",
+      "target": "Gloaming Reach",
+      "key": 0
+    },
+    {
+      "relation": "RULED_BY",
+      "weight": 1.0,
+      "evidence": "Infobox: Ruler",
+      "source": "Hollowreach",
+      "target": "The Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "HAS_PERSONNEL",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel serving at Hollowreach",
+      "source": "Hollowreach",
+      "target": "Ignatz Fellgard",
+      "key": 0
+    },
+    {
+      "relation": "HAS_PERSONNEL",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel serving at Hollowreach",
+      "source": "Hollowreach",
+      "target": "Nymeria Palefroth",
+      "key": 0
+    },
+    {
+      "relation": "HAS_PERSONNEL",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel serving at Hollowreach",
+      "source": "Hollowreach",
+      "target": "Halvard Crowhurst",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel serving at Hollowreach",
+      "source": "Ignatz Fellgard",
+      "target": "Hollowreach",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel serving at Hollowreach",
+      "source": "Nymeria Palefroth",
+      "target": "Hollowreach",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Known members",
+      "source": "Nymeria Palefroth",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel serving at Hollowreach",
+      "source": "Halvard Crowhurst",
+      "target": "Hollowreach",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Hollowvale",
+      "target": "Blood-Moor",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Hollowvale",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Ironfell Citadel",
+      "target": "Weeping Marshes",
+      "key": 0
+    },
+    {
+      "relation": "RULED_BY",
+      "weight": 1.0,
+      "evidence": "Infobox: Ruler",
+      "source": "Ironfell Citadel",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "HAS_PERSONNEL",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel",
+      "source": "Ironfell Citadel",
+      "target": "Isolde Thornwald",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The War of Endless Vigil",
+      "target": "Thorncairn",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The War of Endless Vigil",
+      "target": "Crookvale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The War of Endless Vigil",
+      "target": "Hollowreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The War of Endless Vigil",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Known members",
+      "source": "Isolde Thornwald",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel",
+      "source": "Isolde Thornwald",
+      "target": "Ironfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Known members",
+      "source": "Castellan Fellgard",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Ashgrove the Oathless",
+      "target": "The Purge of Blackport",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Ashgrove the Oathless",
+      "target": "Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Ashgrove the Oathless",
+      "target": "The Hollow Edge",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Ashgrove the Oathless",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Ashgrove the Oathless",
+      "target": "Isolde Fellgard the Unforgiven",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Ashgrove the Oathless",
+      "target": "Ignatz Marrowgate",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Ashgrove the Oathless",
+      "target": "Ironfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Ashgrove the Oathless",
+      "target": "Chalice of Ashdeep",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Ashgrove the Oathless",
+      "target": "Malchior Cindervale the Flame-Touched",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Isolde Fellgard the Unforgiven",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Isolde Fellgard the Unforgiven",
+      "target": "The Purge of Blackport",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Isolde Fellgard the Unforgiven",
+      "target": "Malchior Cindervale the Flame-Touched",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Isolde Fellgard the Unforgiven",
+      "target": "Ossric Ashgrove",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Isolde Fellgard the Unforgiven",
+      "target": "Ignatz Ashgrove the Oathless",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Isolde Fellgard the Unforgiven",
+      "target": "Gloammarch",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Ignatz Marrowgate",
+      "target": "Cindermere Hold",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Marrowgate",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Marrowgate",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Malchior Cindervale the Flame-Touched",
+      "target": "The Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Malchior Cindervale the Flame-Touched",
+      "target": "The Purge of Blackport",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Malchior Cindervale the Flame-Touched",
+      "target": "Fenspire",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Malchior Cindervale the Flame-Touched",
+      "target": "Isolde Fellgard the Unforgiven",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Malchior Cindervale the Flame-Touched",
+      "target": "Ignatz Ashgrove the Oathless",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Ignatz Cindervale",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Ignatz Cindervale",
+      "target": "Marrowwatch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ignatz Cindervale",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Isolde Mournvale (character)",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at",
+      "source": "Isolde Mournvale (character)",
+      "target": "Stormmarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Isolde Mournvale (character)",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Isolde Mournvale (character)",
+      "target": "Isolde Mournvale",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Isolde Nightbrook",
+      "target": "Gloamreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Isolde Nightbrook",
+      "target": "The Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Korvath Greyfen",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at",
+      "source": "Korvath Greyfen",
+      "target": "Embermarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Korvath Greyfen",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Lantern Moth Swarm (creature)",
+      "target": "Lantern Moth Swarm",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Lantern Moth Swarm (creature)",
+      "target": "Ashreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Lantern Moth Swarm (creature)",
+      "target": "The Leaden Accord",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Lysandra Ashgrove",
+      "target": "Ashreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Lysandra Ashgrove",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Lysandra Ashgrove",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Maelis Greyfen",
+      "target": "Hollowreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Maelis Greyfen",
+      "target": "The Purge of Blackport",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Maelis Greyfen",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Maelis Harrowick the Pale",
+      "target": "Court Chronicler",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Maelis Harrowick the Pale",
+      "target": "Embercrag Fortress",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Maelis Harrowick the Pale",
+      "target": "Ignatz Marrowgate",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Maelis Harrowick the Pale",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Maelis Harrowick the Pale",
+      "target": "The Psalter of Seven Sorrows",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Maelis Harrowick the Pale",
+      "target": "Gauntlet of Sorrowfell",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Maelis Wrenfield",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at",
+      "source": "Maelis Wrenfield",
+      "target": "Gloamreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Maelis Wrenfield",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Marsh Revenant (creature)",
+      "target": "Greyfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Marsh Revenant (creature)",
+      "target": "Marsh Revenant",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Morwenna Ashgrove",
+      "target": "Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Morwenna Ashgrove",
+      "target": "Caedmon Fellgard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Morwenna Ashgrove",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Morwenna Ashgrove",
+      "target": "Hollowvale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Morwenna Ashgrove",
+      "target": "The Leaden Accord",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Morwenna Ashgrove",
+      "target": "Sabelle Mournvale the Twice-Crowned",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Sabelle Mournvale the Twice-Crowned",
+      "target": "The Crown of Burned Names",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Sabelle Mournvale the Twice-Crowned",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Sabelle Mournvale the Twice-Crowned",
+      "target": "Morwenna Ashgrove",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Sabelle Mournvale the Twice-Crowned",
+      "target": "The Leaden Accord",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Sabelle Mournvale the Twice-Crowned",
+      "target": "Marrowwatch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Sabelle Mournvale the Twice-Crowned",
+      "target": "Diadem of Sorrowgate",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Morwenna Morvain",
+      "target": "Ashreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Morwenna Morvain",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Morwenna Morvain",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Morwenna Vane",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at",
+      "source": "Morwenna Vane",
+      "target": "Mournwatch",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Morwenna Vosgard",
+      "target": "Ironfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Morwenna Vosgard",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Mournwatch (location)",
+      "target": "Gloaming Reach",
+      "key": 0
+    },
+    {
+      "relation": "RULED_BY",
+      "weight": 1.0,
+      "evidence": "Infobox: Ruler",
+      "source": "Mournwatch (location)",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Mournwatch (location)",
+      "target": "Codex",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Mournwatch (location)",
+      "target": "Mournwatch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Mournwatch (location)",
+      "target": "Annals",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Ossric Ravensmoor",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at",
+      "source": "Ossric Ravensmoor",
+      "target": "Vharencrag Fortress",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ossric Ravensmoor",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Ossric Wrenfield (character)",
+      "target": "Emberdeep",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ossric Wrenfield (character)",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ossric Wrenfield (character)",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Pale Stag of Omens",
+      "target": "Hollowreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Pale Stag of Omens",
+      "target": "The Winter Reckoning",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Winter Reckoning",
+      "target": "Stormmarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Winter Reckoning",
+      "target": "Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Winter Reckoning",
+      "target": "Brannoc Palefroth",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Winter Reckoning",
+      "target": "Cindermere Hold",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Winter Reckoning",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Winter Reckoning",
+      "target": "Marrowwell Abbey",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Winter Reckoning",
+      "target": "The Iron-Ring Cartel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Winter Reckoning",
+      "target": "Gloammarch",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Place of service",
+      "source": "Ravena Harrowick (character)",
+      "target": "Embermarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ravena Harrowick (character)",
+      "target": "Ravena Harrowick",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ravena Harrowick (character)",
+      "target": "House Morvain",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Ravena Harrowick (character)",
+      "target": "Choir Novice",
+      "key": 0
+    },
+    {
+      "relation": "MEMBER_OF",
+      "weight": 1.0,
+      "evidence": "Infobox: Member of",
+      "source": "Ravena Stormwell",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Serves at",
+      "source": "Ravena Stormwell",
+      "target": "Vharenford",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Region",
+      "source": "Vharenford",
+      "target": "Ash Wastes",
+      "key": 0
+    },
+    {
+      "relation": "HAS_PERSONNEL",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel",
+      "source": "Vharenford",
+      "target": "Corvus Duskbane",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Sabelle Blackspire (character)",
+      "target": "Thorncairn",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Sabelle Blackspire (character)",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Salt-Blind Leviathan (creature)",
+      "target": "Salt-Blind Leviathan",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Salt-Blind Leviathan (creature)",
+      "target": "Greythrone",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Serathiel Vane (character)",
+      "target": "Ashen Era",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Serathiel Vane (character)",
+      "target": "Sapper",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Serathiel Vane (character)",
+      "target": "The Bleeding Crown",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Serathiel Vane (character)",
+      "target": "Serathiel Vane",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Serathiel Vane (character)",
+      "target": "Vharencrag Fortress",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Accord of Mournthrone (conflict)",
+      "target": "Fenspire",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Accord of Mournthrone (conflict)",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Accord of Mournthrone (conflict)",
+      "target": "Crookvale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Accord of Mournthrone (conflict)",
+      "target": "Hollowvale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Accord of Mournthrone (conflict)",
+      "target": "The Accord of Mournthrone",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Accord of Mournthrone (conflict)",
+      "target": "Mournthrone",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Accord of Mournthrone (conflict)",
+      "target": "Vharencrag Fortress",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Accord of Mournthrone (conflict)",
+      "target": "Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "SEATED_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Seat",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "Vharenford",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "Voltaire Hollowmere",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "The War of Drowned Light",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "Sundering",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "Halvard Cindervale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "The Ashen Vanguard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "Orin Veyra",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "The Leaden Accord",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "The Accord of Mournthrone",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Ashen Vanguard (faction)",
+      "target": "Ley-ruins",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The War of Drowned Light",
+      "target": "Cindermere Hold",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The War of Drowned Light",
+      "target": "The Silent Choir",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The War of Drowned Light",
+      "target": "Gloamreach",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The War of Drowned Light",
+      "target": "Greyfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "SERVES_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Personnel",
+      "source": "Corvus Duskbane",
+      "target": "Vharenford",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Crown of Burned Names (artifact)",
+      "target": "Hollowvale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Crown of Burned Names (artifact)",
+      "target": "The Crown of Burned Names",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Crown of Burned Names (artifact)",
+      "target": "Blackford",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Hollow Edge (artifact)",
+      "target": "Hollowvale",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Hollow Edge (artifact)",
+      "target": "Crookgate Keep",
+      "key": 0
+    },
+    {
+      "relation": "SEATED_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Seat",
+      "source": "The Iron-Ring Cartel (faction)",
+      "target": "Hollowreach",
+      "key": 0
+    },
+    {
+      "relation": "BELLIGERENT_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Belligerent in",
+      "source": "The Iron-Ring Cartel (faction)",
+      "target": "The Winter Reckoning",
+      "key": 0
+    },
+    {
+      "relation": "BELLIGERENT_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Belligerent in",
+      "source": "The Iron-Ring Cartel (faction)",
+      "target": "The Purge of Blackport",
+      "key": 0
+    },
+    {
+      "relation": "BELLIGERENT_IN",
+      "weight": 1.0,
+      "evidence": "Infobox: Belligerent in",
+      "source": "The Iron-Ring Cartel (faction)",
+      "target": "The Leaden Accord",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Iron-Ring Cartel (faction)",
+      "target": "Halvard Crowhurst",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Psalter of Seven Sorrows (artifact)",
+      "target": "Fenthrone",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Psalter of Seven Sorrows (artifact)",
+      "target": "The Psalter of Seven Sorrows",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Psalter of Seven Sorrows (artifact)",
+      "target": "Ironfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "SEATED_AT",
+      "weight": 1.0,
+      "evidence": "Infobox: Seat",
+      "source": "The Silent Choir (faction)",
+      "target": "Vharencrag Fortress",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Choir (faction)",
+      "target": "Lucan Hollowmere",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Choir (faction)",
+      "target": "The War of Drowned Light",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Choir (faction)",
+      "target": "Brannoc Palefroth",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Choir (faction)",
+      "target": "Ignatz Fellgard",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Choir (faction)",
+      "target": "Tamsin Greyfen",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Choir (faction)",
+      "target": "The War of Endless Vigil",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Choir (faction)",
+      "target": "Ossric Ashgrove",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Choir (faction)",
+      "target": "Thessaly Coldwater",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "The Silent Choir (faction)",
+      "target": "The Winter Reckoning",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Thorn Wraith (creature)",
+      "target": "Thorn Wraith",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Thorn Wraith (creature)",
+      "target": "Ironfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Vault Chitin (creature)",
+      "target": "Greyfell Citadel",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Vault Chitin (creature)",
+      "target": "The War of Endless Vigil",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Vault Chitin (creature)",
+      "target": "Vault Chitin",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Weeping Lurker (creature)",
+      "target": "Embermarch",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Weeping Lurker (creature)",
+      "target": "Weeping Lurker",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONS",
+      "weight": 0.5,
+      "evidence": "Wikilink",
+      "source": "Weeping Lurker (creature)",
+      "target": "The Purge of Blackport",
+      "key": 0
+    }
+  ]
+}

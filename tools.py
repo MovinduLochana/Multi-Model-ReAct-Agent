@@ -291,3 +291,36 @@ def analyze_visual_evidence(image_filename: str, specific_question: str) -> str:
     except Exception as e:
         logger.error("Failed visual analysis on %s: %s", target_path.name, str(e), exc_info=True)
         return f"[VISION ERROR]: Unable to analyze image '{target_path.name}'. Reason: {str(e)}"
+
+
+@tool
+def traverse_knowledge_graph(entity_name: str, relationship_depth: int = 2) -> str:
+    """
+    Traverse the Ashen Era multi-hop Knowledge Graph to explore connections between
+    characters, factions, locations, relics, accords, and conflicts up to a given depth.
+
+    CRITICAL USAGE RULE:
+    When asked a question requiring connections between multiple characters, locations,
+    or items (multi-hop reasoning), you MUST first use this tool to map the relationships
+    before searching the vector database.
+
+    Args:
+        entity_name (str): The name of the character, faction, location, artifact, or event
+                           (e.g., 'Ignatz Cindervale', 'House Morvain', 'Ironfell Citadel',
+                            'Ederon Fellgard', 'The Ashen Vanguard', 'Marrowwatch').
+        relationship_depth (int, optional): Number of relationship hops to traverse (default 2, max 3).
+
+    Returns:
+        str: Structured markdown listing 1-hop and 2-hop connected entities, edge relations
+             (MEMBER_OF, SEATED_AT, RULED_BY, BELLIGERENT_IN, HELD_BY, etc.), and entity properties.
+    """
+    try:
+        from graph_builder import get_knowledge_graph
+        kg = get_knowledge_graph()
+        depth = max(1, min(int(relationship_depth), 3))
+        res = kg.traverse(entity_name, relationship_depth=depth)
+        return kg.format_traversal_as_markdown(res)
+    except Exception as err:
+        logger.error("Knowledge Graph traversal error for '%s': %s", entity_name, str(err), exc_info=True)
+        return f"[KNOWLEDGE GRAPH ERROR]: Unable to traverse entity '{entity_name}'. Reason: {str(err)}"
+

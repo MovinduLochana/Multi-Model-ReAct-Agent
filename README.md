@@ -60,11 +60,31 @@ The pipeline is designed with **zero-crash fallbacks**. If system binaries are m
 
 ---
 
+## 🌐 Running the Production Chainlit GUI (`app.py`)
+
+For the hackathon demonstration and visual evaluation, launch the **Chainlit Web GUI**:
+```powershell
+.\.venv\Scripts\chainlit.exe run app.py -w
+```
+Or with an active virtual environment:
+```powershell
+chainlit run app.py -w
+```
+
+### GUI Highlights:
+- **Collapsible Reasoning Steps**: Watch the agent formulate its Thought, select an Action, and receive Observations in real-time.
+- **Inline Multimodal Visuals**: When `analyze_visual_evidence` is invoked on heraldic banners or plates, the image is rendered directly in the chat interface next to the answer.
+- **Multi-Hop Knowledge Graph**: View 1-hop and 2-hop entity relationships and properties before vector searching.
+- **Fail-Safe Resiliency**: Catches API rate limits or network blips and displays helpful in-chat alerts without crashing.
+
+---
+
 ## 🖥️ How to Use the CLI (`main.py`)
 
-The primary interface for interacting with the Chief Archivist is `main.py`. It supports two distinct operating modes:
+The terminal interface for interacting with the Chief Archivist is `main.py`. It supports two distinct operating modes:
 1. **Interactive REPL Mode** (with conversational memory across turns).
 2. **One-Shot Query Mode** (for automated testing, benchmarks, and single questions).
+
 
 ---
 
