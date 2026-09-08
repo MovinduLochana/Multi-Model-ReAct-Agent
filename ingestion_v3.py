@@ -105,12 +105,40 @@ def convert_pdf_to_images(file_path: Path) -> List[Image.Image]:
     return images
 
 
+OCR_CACHE_FILE = config.BASE_DIR / "scanned_ocr_cache.json"
+
+
+def load_ocr_cache() -> Dict[str, str]:
+    if OCR_CACHE_FILE.exists():
+        try:
+            import json
+            with open(OCR_CACHE_FILE, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return {}
+
+
+def save_ocr_cache(cache: Dict[str, str]):
+    try:
+        import json
+        with open(OCR_CACHE_FILE, "w", encoding="utf-8") as f:
+            json.dump(cache, f, indent=2, ensure_ascii=False)
+    except Exception:
+        pass
+
+
 def ocr_scanned_pdf(file_path: Path) -> str:
     """
     Extracts text from a scanned PDF (.scan.pdf).
-    Tries pytesseract.image_to_string first; if Tesseract is not installed or page is empty,
-    falls back to VLM multimodal OCR. Handles blank pages gracefully.
+    Checks local OCR cache first. Tries pytesseract.image_to_string,
+    and falls back to VLM multimodal OCR if Tesseract is not installed or returns empty.
     """
+    cache = load_ocr_cache()
+    if file_path.name in cache:
+        logger.debug("OCR cache hit for %s", file_path.name)
+        return cache[file_path.name]
+
     logger.info("Running OCR on scanned PDF: %s", file_path.name)
     page_images = convert_pdf_to_images(file_path)
 
@@ -145,6 +173,9 @@ def ocr_scanned_pdf(file_path: Path) -> str:
             logger.debug("Page %d of %s was blank or unreadable.", idx, file_path.name)
 
     full_text = "\n\n".join(extracted_pages)
+    if full_text.strip():
+        cache[file_path.name] = full_text
+        save_ocr_cache(cache)
     return full_text
 
 
