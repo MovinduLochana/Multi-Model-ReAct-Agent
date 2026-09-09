@@ -1,4 +1,4 @@
-# 🏛️ Ashen Era Lore Master — Chief Archivist
+# 🏛️ Ashen Era Lore Master - Chief Archivist
 
 [![SLIIT Codefest 2026](https://img.shields.io/badge/SLIIT_Codefest-2026_AI_Challenge-blue.svg)](https://codefest.sliit.lk/)
 [![Next.js](https://img.shields.io/badge/Next.js-16.3.4_Turbopack-black.svg)](https://nextjs.org/)
